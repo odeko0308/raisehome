@@ -32,6 +32,15 @@
     }
 }
 
+// footerのnav-list(横並び)を「収まるかどうか」ではなく「スマホ実機幅かどうか」で
+// 強制的に縦並びに切り替えたいための専用ブレークポイント（598px）。
+// iPhone XR等の実機幅(414px)をカバーしつつ、タブレット幅では横並びを保つ。
+@mixin footer-sp-collapse {
+    @media (max-width: 598px) {
+        @content;
+    }
+}
+
 // 2点のブレークポイント間で値をなめらかに線形補間するclamp()を生成する
 // （$min-val / $max-valはpx想定の単位なし数値で渡す）
 @function fluid($min-vw, $max-vw, $min-val, $max-val) {
