@@ -407,7 +407,8 @@ body.is-menu-open .main-nav {
   display: flex;
   align-items: center;
   background-color: #55504A;
-  padding: 32px 0;
+  padding-top: clamp(56px, 49.4640522876px + 1.74291939vw, 64px);
+  padding-bottom: 24px;
 }
 .footer .container {
   width: 100%;

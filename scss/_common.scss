@@ -470,7 +470,8 @@ ul {
     display: flex;
     align-items: center;
     background-color: $color-gray;
-    padding: 32px 0;
+    padding-top: fluid(375, 834, 56, 64);
+    padding-bottom: 24px;
 
     .container {
         width: 100%;
