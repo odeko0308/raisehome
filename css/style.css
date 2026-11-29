@@ -407,8 +407,14 @@ body.is-menu-open .main-nav {
   display: flex;
   align-items: center;
   background-color: #55504A;
-  padding-top: clamp(56px, 49.4640522876px + 1.74291939vw, 64px);
-  padding-bottom: 24px;
+  padding-top: 78px;
+  padding-bottom: 79px;
+}
+@media (max-width: 1024px) {
+  .footer {
+    padding-top: clamp(56px, 49.4640522876px + 1.74291939vw, 64px);
+    padding-bottom: 24px;
+  }
 }
 .footer .container {
   width: 100%;
@@ -420,6 +426,11 @@ body.is-menu-open .main-nav {
   justify-content: center;
   gap: 56px;
   width: 100%;
+}
+@media (max-width: 1024px) {
+  .footer__inner {
+    flex-direction: column;
+  }
 }
 .footer__logo {
   color: #FFFFFF;

@@ -33,6 +33,15 @@
     }
 }
 
+// footerのロゴ+ナビ+SNSが、Figma通りの余白(56px/64px/64px)のままでは
+// 1行に収まらなくなる実測幅（1024px、Bootstrap/Tailwindのlg・iPad横向き幅と同じ)を基準に、
+// 1行⇄2行のレイアウト切り替えとpaddingの切り替えをまとめて制御する
+@mixin footer-collapse {
+    @media (max-width: 1024px) {
+        @content;
+    }
+}
+
 // 2点のブレークポイント間で値をなめらかに線形補間するclamp()を生成する
 // （$min-val / $max-valはpx想定の単位なし数値で渡す）
 @function fluid($min-vw, $max-vw, $min-val, $max-val) {

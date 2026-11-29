@@ -470,8 +470,13 @@ ul {
     display: flex;
     align-items: center;
     background-color: $color-gray;
-    padding-top: fluid(375, 834, 56, 64);
-    padding-bottom: 24px;
+    padding-top: 78px;
+    padding-bottom: 79px;
+
+    @include footer-collapse {
+        padding-top: fluid(375, 834, 56, 64);
+        padding-bottom: 24px;
+    }
 
     .container {
         width: 100%;
@@ -484,6 +489,10 @@ ul {
         justify-content: center;
         gap: 56px;
         width: 100%;
+
+        @include footer-collapse {
+            flex-direction: column;
+        }
     }
 
     &__logo {
