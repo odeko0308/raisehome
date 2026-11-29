@@ -168,7 +168,7 @@ ul {
         }
     }
 
-    @include nav-collapse {
+    @include mobile-safe {
         display: none;
     }
 
@@ -190,7 +190,7 @@ ul {
     background-color: $color-gray;
     cursor: pointer;
 
-    @include nav-collapse {
+    @include mobile-safe {
         display: block;
     }
 
@@ -258,7 +258,7 @@ ul {
     visibility: hidden;
     transition: opacity 0.3s ease;
 
-    @include nav-collapse {
+    @include mobile-safe {
         display: block;
     }
 
@@ -501,7 +501,7 @@ ul {
         column-gap: 64px;
         row-gap: 16px;
 
-        @include footer-sp-collapse {
+        @include mobile-safe {
             flex-direction: column;
         }
     }
@@ -513,7 +513,7 @@ ul {
         column-gap: 64px;
         row-gap: 16px;
 
-        @include footer-sp-collapse {
+        @include mobile-safe {
             flex-direction: column;
             align-items: center;
         }

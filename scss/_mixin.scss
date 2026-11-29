@@ -16,10 +16,11 @@
     }
 }
 
-// header内のロゴ+ナビが収まらなくなる実測幅（609px）を基準に、
-// ハンバーガーメニューへの切り替えだけを制御する
-@mixin nav-collapse {
-    @media (max-width: 609px) {
+// 「収まるかどうか」ではなく「スマホの実機幅かどうか」でUIモードを切り替えたい箇所
+// （ヘッダーのハンバーガーメニュー化、フッターナビの縦並び化など）のための共通ブレークポイント。
+// 主要スマホ機種(〜430px程度)を安全にカバーしつつ、タブレット(768px〜)とは十分距離がある640pxを採用。
+@mixin mobile-safe {
+    @media (max-width: 640px) {
         @content;
     }
 }
@@ -28,15 +29,6 @@
 // 「家づくりの」「無料相談」の間で意図した位置に改行を入れるタイミングだけを制御する
 @mixin contact-subtitle-break {
     @media (max-width: 625px) {
-        @content;
-    }
-}
-
-// footerのnav-list(横並び)を「収まるかどうか」ではなく「スマホ実機幅かどうか」で
-// 強制的に縦並びに切り替えたいための専用ブレークポイント（598px）。
-// iPhone XR等の実機幅(414px)をカバーしつつ、タブレット幅では横並びを保つ。
-@mixin footer-sp-collapse {
-    @media (max-width: 598px) {
         @content;
     }
 }
